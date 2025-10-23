@@ -1,0 +1,5 @@
+{
+  "name": "Plank & Core Interval Timer",
+  "description": "A customizable plank and core exercise timer with presets, voice cues, haptics, and workout history tracking.",
+  "requestFramePermissions": []
+}
